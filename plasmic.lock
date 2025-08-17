@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "projectId": "4PJz7bfvs5d6s2Ub7g2vEq",
+      "version": "latest",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "type": "globalVariant",
+          "assetId": "daz2pg3yV9tD",
+          "checksum": "e92895735f1f1375eb42c2ed4463383b"
+        },
+        {
+          "assetId": "4PJz7bfvs5d6s2Ub7g2vEq",
+          "type": "projectCss",
+          "checksum": "4f12533c47a4196c33544819a3235934"
+        },
+        {
+          "assetId": "4PJz7bfvs5d6s2Ub7g2vEq",
+          "checksum": "6e2e5efc209119ae85d7eb2bc68cced1",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "4PJz7bfvs5d6s2Ub7g2vEq",
+          "checksum": "7aac0eb0aeb7c03fa6cd6891c931bbe2",
+          "type": "styleTokensProvider"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "vasNfq7ZM53U",
+          "checksum": "6021523aa5cf45b6dda63af9998a8688"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "vasNfq7ZM53U",
+          "checksum": "6021523aa5cf45b6dda63af9998a8688"
+        }
+      ],
+      "codegenVersion": "0.0.1"
+    }
+  ],
+  "cliVersion": "0.1.342"
+}
